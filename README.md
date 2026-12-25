@@ -10,7 +10,7 @@ of a distro kernel with the patches applied out-of-tree.
 > officially supports it?** Use the sibling package:
 > [`linux-cachyos-surface-latest`](https://github.com/Steefzar/linux-cachyos-surface-latest).
 
-**What it's for:** running a CachyOS kernel (EEVDF/BORE scheduler, LTO, BBR3,
+**What it's for:** running a CachyOS kernel (EEVDF scheduler, LTO, BBR3,
 and CachyOS's other tuning) with Surface hardware support, kept up to date
 automatically as part of your normal system upgrades — rather than manually
 tracking/rebuilding a Surface kernel by hand.
@@ -63,7 +63,7 @@ Surface hardware patches applied on top.
   their patches directly.
 - [CachyOS/linux](https://github.com/CachyOS/linux) and
   [CachyOS/linux-cachyos](https://github.com/CachyOS/linux-cachyos) — the
-  CachyOS kernel base (EEVDF/BORE scheduler, BBR3, LTO and other CachyOS
+  CachyOS kernel base (EEVDF scheduler, BBR3, LTO and other CachyOS
   tuning) this build starts from, and the packaging conventions this
   PKGBUILD is adapted from.
 
